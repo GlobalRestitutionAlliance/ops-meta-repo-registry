@@ -18,11 +18,11 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 | **event** | kebab-case description | `Lead-Azide-Detonation` |
 
 ### Casing rule (REQUIRED)
-**All repo names are lowercase kebab-case** (matching the 700+ existing repos: `africa-us-sn-senegal-master-litigation`, etc.). No uppercase anywhere in the name. The state/city location segment uses an underscore (`ia_middletown`) to keep the state↔city boundary; everything else is hyphen-separated.
+**All repo names are lowercase kebab-case** (matching the 700+ existing repos: `africa-us-sn-senegal-master-litigation`, etc.). No uppercase, no underscores — hyphens only. A segment may contain multiple hyphenated tokens (e.g., location `ia-middletown` = Iowa/Middletown); the registry is the authority for parsing segment boundaries.
 
 ### Examples
-- **Current US domestic:** `current-north-america-us-ia_middletown-lead-azide-detonation`
-- **Current France (future):** `current-africa-fr-sn_dakar-thiaroye-...`
+- **Current US domestic:** `current-north-america-us-ia-middletown-lead-azide-detonation`
+- **Current France (future):** `current-africa-fr-sn-dakar-thiaroye-...`
 - **Historical:** legacy names kept as-is (see below).
 
 ### Historical repos (legacy)

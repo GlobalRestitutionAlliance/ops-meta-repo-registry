@@ -6923,13 +6923,13 @@
       "updated_at": "2026-11-11T02:10:39Z"
     },
     {
-      "name": "current-north-america-us-ia_middletown-lead-azide-detonation",
+      "name": "current-north-america-us-ia-middletown-lead-azide-detonation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "north-america",
       "offending_nation": "us",
-      "location": "ia_middletown",
+      "location": "ia-middletown",
       "event": "lead-azide-detonation",
       "created_at": "2026-12-17",
       "updated_at": "2026-12-17"
