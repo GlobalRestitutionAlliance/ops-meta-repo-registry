@@ -17,9 +17,12 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 | **location** | historical: entire nation; current domestic: `<STATE>_<city>`; current international: `<ISO2>_<city/region>` | state/city for domestic; country/city for international |
 | **event** | kebab-case description | `Lead-Azide-Detonation` |
 
+### Casing rule (REQUIRED)
+**All repo names are lowercase kebab-case** (matching the 700+ existing repos: `africa-us-sn-senegal-master-litigation`, etc.). No uppercase anywhere in the name. The state/city location segment uses an underscore (`ia_middletown`) to keep the state↔city boundary; everything else is hyphen-separated.
+
 ### Examples
-- **Current US domestic:** `Current-north-america-US-IA_Middletown-Lead-Azide-Detonation`
-- **Current France (future):** `Current-africa-FR-SN_Dakar-Thiaroye-...`
+- **Current US domestic:** `current-north-america-us-ia_middletown-lead-azide-detonation`
+- **Current France (future):** `current-africa-fr-sn_dakar-thiaroye-...`
 - **Historical:** legacy names kept as-is (see below).
 
 ### Historical repos (legacy)
