@@ -1033,87 +1033,6 @@
       "updated_at": "2026-12-18T09:01:47Z"
     },
     {
-      "name": "current-pacific-be-id-west-papua-m113-rockets",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:38:47Z",
-      "updated_at": "2026-12-19T02:44:06Z"
-    },
-    {
-      "name": "current-pacific-ch-id-west-papua-small-arms",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:38:53Z",
-      "updated_at": "2026-12-19T02:44:06Z"
-    },
-    {
-      "name": "current-pacific-de-id-west-papua-leopard-tanks",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:38:59Z",
-      "updated_at": "2026-12-19T02:44:07Z"
-    },
-    {
-      "name": "current-pacific-fr-id-west-papua-thales-arms-transfers",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:05Z",
-      "updated_at": "2026-12-19T02:44:09Z"
-    },
-    {
-      "name": "current-pacific-gb-id-west-papua-bp-tangguh-arms",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:10Z",
-      "updated_at": "2026-12-19T02:44:09Z"
-    },
-    {
-      "name": "current-pacific-il-id-west-papua-surveillance-arms-supply",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:17Z",
-      "updated_at": "2026-12-19T02:44:10Z"
-    },
-    {
-      "name": "current-pacific-rs-id-west-papua-krusik-mortars",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:23Z",
-      "updated_at": "2026-12-19T02:44:12Z"
-    },
-    {
-      "name": "current-pacific-ru-id-west-papua-arms-exports-biak",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:29Z",
-      "updated_at": "2026-12-19T02:44:12Z"
-    },
-    {
-      "name": "current-pacific-us-west-papua-master-litigation",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "moana-melanesia",
-      "created_at": "2026-12-19T02:39:34Z",
-      "updated_at": "2026-12-19T15:09:15Z"
-    },
-    {
       "name": "latam-us-ag-antigua-and-barbuda-master-litigation",
       "default_branch": "main",
       "archived": false,
@@ -1420,13 +1339,94 @@
       "updated_at": "2026-12-18T09:03:40Z"
     },
     {
-      "name": "melanesia-id-west-papua-new-guinea-master-litigation",
-      "default_branch": "master",
+      "name": "moana-melanesia-be-id-west-papua-m113-rockets-master-litigation",
+      "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:38:47Z",
+      "updated_at": "2026-12-21T01:56:56Z"
+    },
+    {
+      "name": "moana-melanesia-ch-id-west-papua-small-arms-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:38:53Z",
+      "updated_at": "2026-12-21T01:56:57Z"
+    },
+    {
+      "name": "moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:38:59Z",
+      "updated_at": "2026-12-21T01:56:58Z"
+    },
+    {
+      "name": "moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:05Z",
+      "updated_at": "2026-12-21T01:56:58Z"
+    },
+    {
+      "name": "moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:10Z",
+      "updated_at": "2026-12-21T01:56:59Z"
+    },
+    {
+      "name": "moana-melanesia-id-west-papua-master-litigation",
+      "default_branch": "master",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "moana-melanesia",
       "created_at": "2026-12-19T01:17:22Z",
-      "updated_at": "2026-12-21T00:15:34Z"
+      "updated_at": "2026-12-21T01:57:03Z"
+    },
+    {
+      "name": "moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:17Z",
+      "updated_at": "2026-12-21T01:57:00Z"
+    },
+    {
+      "name": "moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:23Z",
+      "updated_at": "2026-12-21T01:57:00Z"
+    },
+    {
+      "name": "moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:29Z",
+      "updated_at": "2026-12-21T01:57:01Z"
+    },
+    {
+      "name": "moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-melanesia",
+      "created_at": "2026-12-19T02:39:34Z",
+      "updated_at": "2026-12-21T01:57:02Z"
     },
     {
       "name": "north-america-us-ia-middletown-lead-azide-detonation-master-litigation",
@@ -7037,19 +7037,20 @@
     }
   ],
   "counts_by_track_domain": {
-    "curr:moana-melanesia": 10,
+    "curr:moana-melanesia": 9,
     "curr:north-america": 1,
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
+    "hist:moana-melanesia": 1,
     "hist:pacific": 18,
     "hist:turtle-island": 602,
     "hist:usrep": 9,
     "ops:meta": 3
   },
   "counts_by_track": {
-    "curr": 11,
-    "hist": 765,
+    "curr": 10,
+    "hist": 766,
     "ops": 3
   }
 }
