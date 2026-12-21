@@ -14,9 +14,9 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 | Slot | Values | Notes |
 |---|---|---|
 | **track** (optional) | `historical` / `current` | omitted by default; track is carried by registry metadata and the parent folder |
-| **continent** | `africa`, `asia`, `europe`, `north-america`, `south-america`, `moana-<subregion>`, `turtle-island` | `moana` = Pacific/Oceanic theater umbrella; subregions `polynesia`, `melanesia`, `micronesia` |
+| **continent** | `africa`, `asia`, `europe`, `north-america`, `south-america`, `pacific`, `moana-<subregion>`, `turtle-island` | `pacific` = Pacific theater umbrella (default, incl. West Papua); `moana-<subregion>` = Polynesian theaters only (`polynesia`, `micronesia`); `melanesia` retired 2026-12-21 (colonial racial label) |
 | **offending-nation** | 2-digit ISO2 of the oppressing nation: `US`, `ID`, `FR`, `ES`, `PT`, `GB`, `BE`, ... | the government/institution that committed the transgression |
-| **victim-location** | `<STATE>-<city>`, `<ISO2>-<country/region>`, `<ISO2>-<province>`, `<tribe>` | nation-state, province, county, city, or tribe of the victims |
+| **victim-location** | `<tribe>`, `<region>`, `<STATE>-<city>`, or the victim polity's own `<ISO2>-<country/region>` | self-identified name of the victims' land; **never the occupying/offending state's ISO** (`west-papua`, not `id-west-papua`; `ps-gaza`, not `il-gaza`) |
 | **event** (optional) | kebab-case description | only for an independent single-event repo, e.g. `lead-azide-detonation` |
 
 ### Casing rule (REQUIRED)
@@ -26,7 +26,7 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 - **Jurisdiction master:** `africa-us-sn-senegal-master-litigation`
 - **Turtle Island (own format):** `turtle-island-us-ak-agdaagux-tribe-of-king-cove-master-litigation`
 - **Independent single event:** `north-america-us-ia-middletown-lead-azide-detonation-master-litigation`
-- **Melanesia (West Papua):** `moana-melanesia-id-west-papua-master-litigation`
+- **West Papua:** `pacific-id-west-papua-master-litigation`
 - **Reparations:** `african-american-nl-reparations-master-litigation`
 
 ### Turtle Island (own format, honors victims)
@@ -35,7 +35,7 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 ### Historical repos (legacy)
 Existing historical repos are **NOT renamed**. They keep their legacy names:
 - `africa-us-<iso>-<country>-master-litigation`
-- `asia-us-...`, `latam-us-...`, `pacific-us-...` (legacy alias of `moana-*`), `turtle-island-us-...`
+- `asia-us-...`, `latam-us-...`, `pacific-us-...`, `turtle-island-us-...`
 - `african-american-...-reparations-master-litigation`
 
 The registry maps each legacy name to its `track` and `domain_legacy` for metadata/search. Removing the continent prefix is explicitly **out of scope** (critical change, not adopted).
@@ -48,34 +48,34 @@ The registry maps each legacy name to its `track` and `domain_legacy` for metada
 | `ops` | org infra / meta / registry |
 
 ### Continents
-Canonical: `africa`, `asia`, `europe`, `north-america`, `south-america`, `moana`, `turtle-island`
+Canonical: `africa`, `asia`, `europe`, `north-america`, `south-america`, `pacific`, `moana` (Polynesia only), `turtle-island`
 
-- `moana` = Pacific/Oceanic theater umbrella (owner-selected self-determination token). Subregions: `polynesia`, `melanesia`, `micronesia`; slug form `moana-<subregion>`.
+- `pacific` = Pacific theater umbrella (default; self-identification used by West Papuan movements). `moana` is retained only for Polynesian theaters: slug form `moana-<subregion>` (`polynesia`, `micronesia`). `melanesia` retired 2026-12-21 (colonial racial label).
 - `turtle-island` = Indigenous North America only (cultural/historical token), not an umbrella for the Pacific.
 - `north-america` / `south-america` = standard continents (US/Canada → north-america; no special "colony" token).
-- Legacy aliases, retained until renamed: `pacific` (= `moana`; 18 `pacific-us-*` repos), `latam` (= Latin America; 34 repos).
-- Note: `US_TURTLE_ISLAND_NATIVES/PACIFIC` is the BIA Pacific region (California tribes), unrelated to the Oceanic theater.
+- Legacy aliases, retained until renamed: `latam` (= Latin America; 34 repos). `pacific` is canonical again (2026-12-21); the 18 `pacific-us-*` repos are unchanged.
+- Note: `US_TURTLE_ISLAND_NATIVES/PACIFIC` is the BIA Pacific region (California tribes), unrelated to the Pacific theater.
 
 ### Reserved and pending
 - **Hawaii (Polynesia):** reserved as `moana-polynesia-us-hi-hawaii-master-litigation`; no local repo exists (an earlier `US_HK_HAWAIIAN_KINGDOM` folder was removed - `HK` is Hong Kong's ISO code, Hawaii is `US-HI`).
 - **US Virgin Islands:** geographically Caribbean, currently misfiled under `PACIFIC`; pending move to `LATIN_AMERICA` as `latam-us-vi-us-virgin-islands-master-litigation`.
 
-### Rename log (2026-12-20)
-Local `CURRENT_EVENTS/` folders renamed to the v2 contract. GitHub remotes renamed to the same v2 names on 2026-12-20 (verified; old URLs redirect).
+### Rename log (2026-12-20, finalized 2026-12-21)
+Local `CURRENT_EVENTS/` folders and GitHub remotes renamed to the v2 contract. Final names (2026-12-21) use the `pacific` theater token and the self-identified victim location `west-papua` (occupier ISO removed; `melanesia` retired as a colonial racial label). Earlier v1 names remain in git history only (old URLs redirect).
 
-| Old | New |
-|---|---|
-| `current-north-america-us-ia-middletown-lead-azide-detonation` | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
-| `current-pacific-be-id-west-papua-m113-rockets` | `moana-melanesia-be-id-west-papua-m113-rockets-master-litigation` |
-| `current-pacific-ch-id-west-papua-small-arms` | `moana-melanesia-ch-id-west-papua-small-arms-master-litigation` |
-| `current-pacific-de-id-west-papua-leopard-tanks` | `moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation` |
-| `current-pacific-fr-id-west-papua-thales-arms-transfers` | `moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation` |
-| `current-pacific-gb-id-west-papua-bp-tangguh-arms` | `moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation` |
-| `current-pacific-il-id-west-papua-surveillance-arms-supply` | `moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation` |
-| `current-pacific-rs-id-west-papua-krusik-mortars` | `moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation` |
-| `current-pacific-ru-id-west-papua-arms-exports-biak` | `moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation` |
-| `current-pacific-us-id-west-papua-december-2026-unrest` | `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` |
-| `historical-oceania-id-west-papua-indonesian-occupation` | `moana-melanesia-id-west-papua-master-litigation` |
+| Final repository |
+|---|
+| `pacific-us-west-papua-december-2026-unrest-master-litigation` |
+| `pacific-id-west-papua-master-litigation` |
+| `pacific-be-west-papua-m113-rockets-master-litigation` |
+| `pacific-ch-west-papua-small-arms-master-litigation` |
+| `pacific-de-west-papua-leopard-tanks-master-litigation` |
+| `pacific-fr-west-papua-thales-arms-transfers-master-litigation` |
+| `pacific-gb-west-papua-bp-tangguh-arms-master-litigation` |
+| `pacific-il-west-papua-surveillance-arms-supply-master-litigation` |
+| `pacific-rs-west-papua-krusik-mortars-master-litigation` |
+| `pacific-ru-west-papua-arms-exports-biak-master-litigation` |
+| `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
 
 ## Files
 - `registry/repos.json` — full inventory (779 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
