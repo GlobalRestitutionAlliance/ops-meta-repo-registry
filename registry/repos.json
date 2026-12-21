@@ -3,7 +3,7 @@
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
   "generated_at": "2026-12-21T00:00:00Z",
-  "repo_count": 784,
+  "repo_count": 786,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -1462,6 +1462,24 @@
       "domain_legacy": "west-papua",
       "created_at": "2026-12-21T06:22:48Z",
       "updated_at": "2026-12-21T06:23:08Z"
+    },
+    {
+      "name": "pacific-pg-bougainville-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-21T06:38:41Z",
+      "updated_at": "2026-12-21T06:38:50Z"
+    },
+    {
+      "name": "pacific-pt-new-guinea-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-21T06:36:26Z",
+      "updated_at": "2026-12-21T06:36:34Z"
     },
     {
       "name": "pacific-rs-west-papua-krusik-mortars-master-litigation",
@@ -7086,7 +7104,7 @@
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
-    "hist:pacific": 19,
+    "hist:pacific": 21,
     "hist:polynesia": 1,
     "hist:turtle-island": 602,
     "hist:usrep": 9,
@@ -7095,7 +7113,7 @@
   },
   "counts_by_track": {
     "curr": 13,
-    "hist": 768,
+    "hist": 770,
     "ops": 3
   }
 }
