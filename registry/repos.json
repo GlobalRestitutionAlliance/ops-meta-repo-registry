@@ -3,7 +3,7 @@
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
   "generated_at": "2026-12-21T00:00:00Z",
-  "repo_count": 782,
+  "repo_count": 783,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -1363,6 +1363,15 @@
       "domain_legacy": "meta",
       "created_at": "2026-12-17T21:32:01Z",
       "updated_at": "2026-12-17T21:32:04Z"
+    },
+    {
+      "name": "pacific-au-west-papua-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "west-papua",
+      "created_at": "2026-12-21T06:30:44Z",
+      "updated_at": "2026-12-21T06:30:53Z"
     },
     {
       "name": "pacific-be-west-papua-m113-rockets-master-litigation",
@@ -7064,7 +7073,7 @@
   ],
   "counts_by_track_domain": {
     "curr:north-america": 1,
-    "curr:west-papua": 11,
+    "curr:west-papua": 12,
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
@@ -7076,7 +7085,7 @@
     "ops:meta": 3
   },
   "counts_by_track": {
-    "curr": 12,
+    "curr": 13,
     "hist": 767,
     "ops": 3
   }
