@@ -48,7 +48,7 @@ The registry maps each legacy name to its `track` and `domain_legacy` for metada
 - `north-america` / `south-america` = standard continents (US/Canada → north-america; no special "colony" token).
 
 ## Files
-- `registry/repos.json` — full inventory (767 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` - full inventory (779 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.
