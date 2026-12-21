@@ -3,7 +3,7 @@
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
   "generated_at": "2026-12-21T00:00:00Z",
-  "repo_count": 783,
+  "repo_count": 784,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -1390,6 +1390,15 @@
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:38:53Z",
       "updated_at": "2026-12-21T05:34:44Z"
+    },
+    {
+      "name": "pacific-de-new-guinea-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-21T06:33:46Z",
+      "updated_at": "2026-12-21T06:33:55Z"
     },
     {
       "name": "pacific-de-west-papua-leopard-tanks-master-litigation",
@@ -7077,7 +7086,7 @@
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
-    "hist:pacific": 18,
+    "hist:pacific": 19,
     "hist:polynesia": 1,
     "hist:turtle-island": 602,
     "hist:usrep": 9,
@@ -7086,7 +7095,7 @@
   },
   "counts_by_track": {
     "curr": 13,
-    "hist": 767,
+    "hist": 768,
     "ops": 3
   }
 }

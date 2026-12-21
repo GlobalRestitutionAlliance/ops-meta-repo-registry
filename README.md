@@ -78,7 +78,7 @@ Local `CURRENT_EVENTS/` folders and GitHub remotes renamed to the v2 contract. F
 | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
 
 ## Files
-- `registry/repos.json` — full inventory (783 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` — full inventory (784 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.
