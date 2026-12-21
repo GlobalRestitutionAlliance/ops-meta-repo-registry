@@ -62,23 +62,24 @@ Canonical: `africa`, `asia`, `europe`, `north-america`, `south-america`, `pacifi
 
 ### Rename log (2026-12-20, finalized 2026-12-21)
 Local `CURRENT_EVENTS/` folders and GitHub remotes renamed to the v2 contract. Final names (2026-12-21) use the `pacific` theater token and the self-identified victim location `west-papua` (occupier ISO removed; `melanesia` retired as a colonial racial label). Earlier v1 names remain in git history only (old URLs redirect).
+**Homogeneity rule (2026-12-21):** a master repo carries no event segment - `master-litigation` is the terminal token and events live inside the repo, never in its title.
 
 | Final repository |
 |---|
-| `pacific-us-west-papua-december-2026-unrest-master-litigation` |
+| `pacific-us-west-papua-master-litigation` |
 | `pacific-id-west-papua-master-litigation` |
-| `pacific-be-west-papua-m113-rockets-master-litigation` |
-| `pacific-ch-west-papua-small-arms-master-litigation` |
-| `pacific-de-west-papua-leopard-tanks-master-litigation` |
-| `pacific-fr-west-papua-thales-arms-transfers-master-litigation` |
-| `pacific-gb-west-papua-bp-tangguh-arms-master-litigation` |
-| `pacific-il-west-papua-surveillance-arms-supply-master-litigation` |
-| `pacific-rs-west-papua-krusik-mortars-master-litigation` |
-| `pacific-ru-west-papua-arms-exports-biak-master-litigation` |
+| `pacific-be-west-papua-master-litigation` |
+| `pacific-ch-west-papua-master-litigation` |
+| `pacific-de-west-papua-master-litigation` |
+| `pacific-fr-west-papua-master-litigation` |
+| `pacific-gb-west-papua-master-litigation` |
+| `pacific-il-west-papua-master-litigation` |
+| `pacific-rs-west-papua-master-litigation` |
+| `pacific-ru-west-papua-master-litigation` |
 | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
 
 ## Files
-- `registry/repos.json` — full inventory (784 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` — full inventory (786 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.

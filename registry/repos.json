@@ -1374,22 +1374,22 @@
       "updated_at": "2026-12-21T06:30:53Z"
     },
     {
-      "name": "pacific-be-west-papua-m113-rockets-master-litigation",
+      "name": "pacific-be-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:38:47Z",
-      "updated_at": "2026-12-21T05:34:44Z"
+      "updated_at": "2026-12-21T14:34:46Z"
     },
     {
-      "name": "pacific-ch-west-papua-small-arms-master-litigation",
+      "name": "pacific-ch-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:38:53Z",
-      "updated_at": "2026-12-21T05:34:44Z"
+      "updated_at": "2026-12-21T14:34:47Z"
     },
     {
       "name": "pacific-de-new-guinea-master-litigation",
@@ -1401,31 +1401,31 @@
       "updated_at": "2026-12-21T06:33:55Z"
     },
     {
-      "name": "pacific-de-west-papua-leopard-tanks-master-litigation",
+      "name": "pacific-de-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:38:59Z",
-      "updated_at": "2026-12-21T05:34:45Z"
+      "updated_at": "2026-12-21T14:34:47Z"
     },
     {
-      "name": "pacific-fr-west-papua-thales-arms-transfers-master-litigation",
+      "name": "pacific-fr-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:05Z",
-      "updated_at": "2026-12-21T05:34:46Z"
+      "updated_at": "2026-12-21T14:34:48Z"
     },
     {
-      "name": "pacific-gb-west-papua-bp-tangguh-arms-master-litigation",
+      "name": "pacific-gb-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:10Z",
-      "updated_at": "2026-12-21T05:34:46Z"
+      "updated_at": "2026-12-21T14:34:49Z"
     },
     {
       "name": "pacific-id-west-papua-master-litigation",
@@ -1437,13 +1437,13 @@
       "updated_at": "2026-12-21T05:34:50Z"
     },
     {
-      "name": "pacific-il-west-papua-surveillance-arms-supply-master-litigation",
+      "name": "pacific-il-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:17Z",
-      "updated_at": "2026-12-21T05:34:47Z"
+      "updated_at": "2026-12-21T14:34:50Z"
     },
     {
       "name": "pacific-jp-west-papua-master-litigation",
@@ -1482,22 +1482,22 @@
       "updated_at": "2026-12-21T06:36:34Z"
     },
     {
-      "name": "pacific-rs-west-papua-krusik-mortars-master-litigation",
+      "name": "pacific-rs-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:23Z",
-      "updated_at": "2026-12-21T05:34:48Z"
+      "updated_at": "2026-12-21T14:34:50Z"
     },
     {
-      "name": "pacific-ru-west-papua-arms-exports-biak-master-litigation",
+      "name": "pacific-ru-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:29Z",
-      "updated_at": "2026-12-21T05:34:49Z"
+      "updated_at": "2026-12-21T14:34:51Z"
     },
     {
       "name": "pacific-us-as-american-samoa-master-litigation",
@@ -1653,13 +1653,13 @@
       "updated_at": "2026-12-17T22:14:43Z"
     },
     {
-      "name": "pacific-us-west-papua-december-2026-unrest-master-litigation",
+      "name": "pacific-us-west-papua-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:34Z",
-      "updated_at": "2026-12-21T05:34:49Z"
+      "updated_at": "2026-12-21T14:34:52Z"
     },
     {
       "name": "pacific-us-ws-samoa-master-litigation",
