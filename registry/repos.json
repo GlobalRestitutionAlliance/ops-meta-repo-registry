@@ -3,7 +3,7 @@
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
   "generated_at": "2026-12-21T00:00:00Z",
-  "repo_count": 781,
+  "repo_count": 782,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -1426,6 +1426,15 @@
       "domain_legacy": "west-papua",
       "created_at": "2026-12-19T02:39:17Z",
       "updated_at": "2026-12-21T05:34:47Z"
+    },
+    {
+      "name": "pacific-jp-west-papua-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "west-papua",
+      "created_at": "2026-12-21T06:27:15Z",
+      "updated_at": "2026-12-21T06:27:36Z"
     },
     {
       "name": "pacific-nl-west-papua-master-litigation",
@@ -7055,7 +7064,7 @@
   ],
   "counts_by_track_domain": {
     "curr:north-america": 1,
-    "curr:west-papua": 10,
+    "curr:west-papua": 11,
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
@@ -7067,7 +7076,7 @@
     "ops:meta": 3
   },
   "counts_by_track": {
-    "curr": 11,
+    "curr": 12,
     "hist": 767,
     "ops": 3
   }
