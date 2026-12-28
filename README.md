@@ -18,7 +18,7 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 | **track** (optional) | `historical` / `current` | omitted by default; track is carried by registry metadata and the parent folder |
 | **continent** | `africa`, `asia`, `europe`, `north-america`, `south-america`, `pacific`, `moana-<subregion>`, `turtle-island` | `pacific` = Pacific theater umbrella (default, incl. West Papua); `moana-<subregion>` = Polynesian theaters only (`polynesia`, `micronesia`); `melanesia` retired 2026-12-21 (colonial racial label) |
 | **offending-nation** | 2-digit ISO2 of the oppressing nation: `US`, `ID`, `FR`, `ES`, `PT`, `GB`, `BE`, ... | the government/institution that committed the transgression |
-| **victim-location** | `<tribe>`, `<region>`, `<STATE>-<city>`, or the victim polity's own `<ISO2>-<country/region>` | self-identified name of the victims' land; **never the occupying/offending state's ISO** (`west-papua`, not `id-west-papua`; `ps-gaza`, not `il-gaza`) |
+| **victim-location** | `<tribe>`, `<region>`, `<STATE>-<city>`, or the victim polity's own `<ISO2>-<country/region>` | self-identified name of the victims' land; **never the occupying/offending state's ISO** (`west-papua`, not `id-west-papua`; `ps-gaza`, not `il-gaza`). **No settler-colonial exonyms (user directive 2026-12-28):** use the people's own name — Kanaky, Māʻohi Nui, Karukera, Madinina, Wa'omoni, Nagalim, Kawthoolei, Ambazonia, Imuhagh, Kalaallit Nunaat |
 | **event** (optional) | kebab-case description | only for an independent single-event repo, e.g. `lead-azide-detonation` |
 
 ### Casing rule (REQUIRED)
@@ -32,7 +32,11 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 - **Reparations:** `african-american-nl-reparations-master-litigation`
 
 ### Turtle Island (own format, honors victims)
-`turtle-island-us-<state>-<tribe>-master-litigation`. Reserved for Indigenous North America; it is not an umbrella for the Pacific.
+`turtle-island-<offending-nation ISO2>-<state/province>-<tribe/nation>-master-litigation`.
+Reserved for Indigenous North America; it is not an umbrella for the Pacific.
+- **United States:** `turtle-island-us-<state>-<tribe>` (legacy BIA format; e.g. `turtle-island-us-sd-lakota-nation`).
+- **Canada (amendment approved by user 2026-12-28):** `turtle-island-ca-<province>-<nation>` (e.g. `turtle-island-ca-bc-wetsuweten`, `turtle-island-ca-qc-kanienkehaka`, `turtle-island-ca-prairies-metis`). Multi-province nations use the affected provinces (`sk-mb-cree`, `nl-qc-innu`).
+- **Naming doctrine (user directive 2026-12-28):** victim-location uses the people's OWN self-determined name, never settler-colonial exonyms (e.g. Kanaky not New Caledonia; Māʻohi Nui not French Polynesia; Karukera/Madinina/Wa'omoni (Kalinago) not Guadeloupe/Martinique/Barbuda; Nagalim, Kawthoolei, Ambazonia, Imuhagh, Kalaallit Nunaat).
 
 ### Historical repos (legacy)
 Existing historical repos are **NOT renamed**. They keep their legacy names:
