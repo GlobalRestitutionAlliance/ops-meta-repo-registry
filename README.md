@@ -2,6 +2,8 @@
 
 Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inventory, legacy mapping, and track/domain classification.
 
+> **PERMANENT STANDARD (2026-12-28):** Every repo registered here must conform to `CUBA_BASELINE_STANDARD.md` (workspace root) — canonical structure, Phases A–I pipeline, evidentiary doctrine (no fabrication; hash everything; status discipline), and the Research Thoroughness Doctrine (Kennedy–Lansky–Onassis exemplar). Binding on all sessions/agents/models. Amendment only by direct user directive.
+
 ## Naming Contract (v2)
 
 ### Grammar
@@ -79,7 +81,7 @@ Local `CURRENT_EVENTS/` folders and GitHub remotes renamed to the v2 contract. F
 | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
 
 ## Files
-- `registry/repos.json` — full inventory (786 repos) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` — full inventory (836 repos as of 2026-12-28) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.

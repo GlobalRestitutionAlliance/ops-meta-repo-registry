@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
-  "generated_at": "2026-12-21T00:00:00Z",
-  "repo_count": 786,
+  "generated_at": "2026-12-28T18:54:23Z",
+  "repo_count": 899,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -2229,6 +2229,15 @@
       "updated_at": "2026-11-22T06:22:25Z"
     },
     {
+      "name": "turtle-island-us-ak-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:21Z",
+      "updated_at": "2026-12-24T03:43:23Z"
+    },
+    {
       "name": "turtle-island-us-ak-mcgrath-native-village-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -3732,6 +3741,15 @@
       "updated_at": "2026-11-22T06:24:11Z"
     },
     {
+      "name": "turtle-island-us-al-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:18Z",
+      "updated_at": "2026-12-24T03:43:20Z"
+    },
+    {
       "name": "turtle-island-us-al-poarch-band-of-creek-indians-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -3739,6 +3757,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T10:56:44Z",
       "updated_at": "2026-11-22T06:24:12Z"
+    },
+    {
+      "name": "turtle-island-us-ar-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:30Z",
+      "updated_at": "2026-12-24T03:43:32Z"
     },
     {
       "name": "turtle-island-us-az-ak-chin-indian-community-master-litigation",
@@ -3820,6 +3847,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T05:22:20Z",
       "updated_at": "2026-11-22T06:24:18Z"
+    },
+    {
+      "name": "turtle-island-us-az-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:25Z",
+      "updated_at": "2026-12-24T03:43:28Z"
     },
     {
       "name": "turtle-island-us-az-navajo-nation-arizona-new-mexico-utah-master-litigation",
@@ -4434,6 +4470,15 @@
       "updated_at": "2026-11-22T06:25:02Z"
     },
     {
+      "name": "turtle-island-us-ca-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:30Z",
+      "updated_at": "2026-12-22T20:21:32Z"
+    },
+    {
       "name": "turtle-island-us-ca-mechoopda-indian-tribe-of-chico-rancheri-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4866,6 +4911,15 @@
       "updated_at": "2026-11-22T06:25:33Z"
     },
     {
+      "name": "turtle-island-us-co-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:34Z",
+      "updated_at": "2026-12-24T03:43:36Z"
+    },
+    {
       "name": "turtle-island-us-co-southern-ute-indian-tribe-of-the-souther-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4893,6 +4947,15 @@
       "updated_at": "2026-11-22T06:25:35Z"
     },
     {
+      "name": "turtle-island-us-ct-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:38Z",
+      "updated_at": "2026-12-24T03:43:40Z"
+    },
+    {
       "name": "turtle-island-us-ct-mohegan-tribe-of-indians-of-connecticut-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4900,6 +4963,24 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T10:57:16Z",
       "updated_at": "2026-11-22T06:25:35Z"
+    },
+    {
+      "name": "turtle-island-us-dc-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:34Z",
+      "updated_at": "2026-12-22T20:21:37Z"
+    },
+    {
+      "name": "turtle-island-us-de-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:42Z",
+      "updated_at": "2026-12-24T03:43:44Z"
     },
     {
       "name": "turtle-island-us-dw-nuclear-downwinders-master-litigation",
@@ -4920,6 +5001,15 @@
       "updated_at": "2026-12-18T09:04:53Z"
     },
     {
+      "name": "turtle-island-us-fl-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:46Z",
+      "updated_at": "2026-12-24T03:43:48Z"
+    },
+    {
       "name": "turtle-island-us-fl-miccosukee-tribe-of-indians-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4938,6 +5028,15 @@
       "updated_at": "2026-11-22T06:25:38Z"
     },
     {
+      "name": "turtle-island-us-ga-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:50Z",
+      "updated_at": "2026-12-24T03:43:52Z"
+    },
+    {
       "name": "turtle-island-us-gt-guantanamo-detainees-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4945,6 +5044,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T02:48:47Z",
       "updated_at": "2026-11-22T06:25:39Z"
+    },
+    {
+      "name": "turtle-island-us-ia-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:38Z",
+      "updated_at": "2026-12-24T06:53:41Z"
     },
     {
       "name": "turtle-island-us-ia-sac-fox-tribe-of-the-mississippi-in-iowa-master-litigation",
@@ -4974,6 +5082,15 @@
       "updated_at": "2026-11-22T06:25:41Z"
     },
     {
+      "name": "turtle-island-us-id-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T03:43:54Z",
+      "updated_at": "2026-12-24T03:43:55Z"
+    },
+    {
       "name": "turtle-island-us-id-nez-perce-tribe-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -4990,6 +5107,24 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T23:11:56Z",
       "updated_at": "2026-11-22T06:25:42Z"
+    },
+    {
+      "name": "turtle-island-us-il-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:30Z",
+      "updated_at": "2026-12-24T06:53:32Z"
+    },
+    {
+      "name": "turtle-island-us-in-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:34Z",
+      "updated_at": "2026-12-24T06:53:36Z"
     },
     {
       "name": "turtle-island-us-ja-japanese-american-internees-master-litigation",
@@ -5019,6 +5154,15 @@
       "updated_at": "2026-11-22T06:25:44Z"
     },
     {
+      "name": "turtle-island-us-ks-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:22:09Z",
+      "updated_at": "2026-12-22T20:22:12Z"
+    },
+    {
       "name": "turtle-island-us-ks-prairie-band-potawatomi-nation-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5035,6 +5179,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-05T23:18:51Z",
       "updated_at": "2026-11-22T06:25:45Z"
+    },
+    {
+      "name": "turtle-island-us-ky-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:43Z",
+      "updated_at": "2026-12-24T06:53:45Z"
     },
     {
       "name": "turtle-island-us-la-chitimacha-tribe-of-louisiana-master-litigation",
@@ -5064,6 +5217,15 @@
       "updated_at": "2026-11-22T06:25:47Z"
     },
     {
+      "name": "turtle-island-us-la-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:47Z",
+      "updated_at": "2026-12-24T06:53:50Z"
+    },
+    {
       "name": "turtle-island-us-la-tunica-biloxi-indian-tribe-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5082,6 +5244,15 @@
       "updated_at": "2026-11-22T06:25:48Z"
     },
     {
+      "name": "turtle-island-us-ma-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:54:00Z",
+      "updated_at": "2026-12-24T06:54:02Z"
+    },
+    {
       "name": "turtle-island-us-ma-wampanoag-tribe-of-gay-head-aquinnah-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5091,6 +5262,15 @@
       "updated_at": "2026-11-22T06:25:49Z"
     },
     {
+      "name": "turtle-island-us-md-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:55Z",
+      "updated_at": "2026-12-24T06:53:58Z"
+    },
+    {
       "name": "turtle-island-us-me-houlton-band-of-maliseet-indians-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5098,6 +5278,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T12:00:29Z",
       "updated_at": "2026-11-22T06:25:49Z"
+    },
+    {
+      "name": "turtle-island-us-me-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:53:51Z",
+      "updated_at": "2026-12-24T06:53:54Z"
     },
     {
       "name": "turtle-island-us-me-mikmaq-nation-previously-listed-as-aroos-master-litigation",
@@ -5208,6 +5397,15 @@
       "updated_at": "2026-11-22T06:25:57Z"
     },
     {
+      "name": "turtle-island-us-mi-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:22:05Z",
+      "updated_at": "2026-12-22T20:22:07Z"
+    },
+    {
       "name": "turtle-island-us-mi-match-e-be-nash-she-wish-band-of-pottawa-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5260,6 +5458,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T20:08:50Z",
       "updated_at": "2026-11-22T06:26:01Z"
+    },
+    {
+      "name": "turtle-island-us-mn-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:47Z",
+      "updated_at": "2026-12-22T20:21:50Z"
     },
     {
       "name": "turtle-island-us-mn-minnesota-chippewa-tribe-minnesota-bois--master-litigation",
@@ -5370,6 +5577,24 @@
       "updated_at": "2026-11-22T06:26:09Z"
     },
     {
+      "name": "turtle-island-us-mo-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:43Z",
+      "updated_at": "2026-12-22T20:21:45Z"
+    },
+    {
+      "name": "turtle-island-us-ms-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:54:04Z",
+      "updated_at": "2026-12-24T06:54:06Z"
+    },
+    {
       "name": "turtle-island-us-ms-mississippi-band-of-choctaw-indians-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5442,6 +5667,15 @@
       "updated_at": "2026-11-22T06:26:14Z"
     },
     {
+      "name": "turtle-island-us-mt-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T06:54:07Z",
+      "updated_at": "2026-12-24T06:54:10Z"
+    },
+    {
       "name": "turtle-island-us-mt-northern-cheyenne-tribe-of-the-northern--master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5476,6 +5710,24 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T13:01:24Z",
       "updated_at": "2026-11-22T06:26:16Z"
+    },
+    {
+      "name": "turtle-island-us-nc-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:46Z",
+      "updated_at": "2026-12-24T10:00:48Z"
+    },
+    {
+      "name": "turtle-island-us-nd-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:50Z",
+      "updated_at": "2026-12-24T10:00:53Z"
     },
     {
       "name": "turtle-island-us-nd-spirit-lake-tribe-north-dakota-master-litigation",
@@ -5514,6 +5766,15 @@
       "updated_at": "2026-11-22T06:26:19Z"
     },
     {
+      "name": "turtle-island-us-ne-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:24Z",
+      "updated_at": "2026-12-24T10:00:26Z"
+    },
+    {
       "name": "turtle-island-us-ne-omaha-tribe-of-nebraska-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5550,6 +5811,24 @@
       "updated_at": "2026-11-22T06:26:21Z"
     },
     {
+      "name": "turtle-island-us-nh-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:33Z",
+      "updated_at": "2026-12-24T10:00:35Z"
+    },
+    {
+      "name": "turtle-island-us-nj-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:37Z",
+      "updated_at": "2026-12-24T10:00:40Z"
+    },
+    {
       "name": "turtle-island-us-nm-jicarilla-apache-nation-new-mexico-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5557,6 +5836,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T02:17:46Z",
       "updated_at": "2026-11-22T06:26:21Z"
+    },
+    {
+      "name": "turtle-island-us-nm-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:42Z",
+      "updated_at": "2026-12-24T10:00:44Z"
     },
     {
       "name": "turtle-island-us-nm-mescalero-apache-tribe-of-the-mescalero--master-litigation",
@@ -5793,6 +6081,15 @@
       "updated_at": "2026-11-22T06:26:38Z"
     },
     {
+      "name": "turtle-island-us-nv-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:28Z",
+      "updated_at": "2026-12-24T10:00:31Z"
+    },
+    {
       "name": "turtle-island-us-nv-moapa-band-of-paiute-indians-of-the-moap-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5910,6 +6207,15 @@
       "updated_at": "2026-11-22T06:26:46Z"
     },
     {
+      "name": "turtle-island-us-ny-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T22:57:31Z",
+      "updated_at": "2026-12-22T22:57:34Z"
+    },
+    {
       "name": "turtle-island-us-ny-oneida-indian-nation-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -5971,6 +6277,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T14:02:14Z",
       "updated_at": "2026-11-22T06:26:51Z"
+    },
+    {
+      "name": "turtle-island-us-oh-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:56Z",
+      "updated_at": "2026-12-22T20:21:58Z"
     },
     {
       "name": "turtle-island-us-ok-absentee-shawnee-tribe-of-indians-of-okl-master-litigation",
@@ -6115,6 +6430,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T00:20:13Z",
       "updated_at": "2026-11-22T06:27:01Z"
+    },
+    {
+      "name": "turtle-island-us-ok-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:55Z",
+      "updated_at": "2026-12-24T10:00:57Z"
     },
     {
       "name": "turtle-island-us-ok-miami-tribe-of-oklahoma-master-litigation",
@@ -6387,6 +6711,24 @@
       "updated_at": "2026-11-22T06:27:20Z"
     },
     {
+      "name": "turtle-island-us-or-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:00:59Z",
+      "updated_at": "2026-12-24T10:01:01Z"
+    },
+    {
+      "name": "turtle-island-us-pa-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T10:01:03Z",
+      "updated_at": "2026-12-24T10:01:05Z"
+    },
+    {
       "name": "turtle-island-us-paiute-indian-tribe-of-utah-cedar-band-o-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -6441,6 +6783,15 @@
       "updated_at": "2026-11-22T06:27:24Z"
     },
     {
+      "name": "turtle-island-us-ri-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:01Z",
+      "updated_at": "2026-12-24T13:06:03Z"
+    },
+    {
       "name": "turtle-island-us-ri-narragansett-indian-tribe-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -6457,6 +6808,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T14:02:33Z",
       "updated_at": "2026-11-22T06:27:25Z"
+    },
+    {
+      "name": "turtle-island-us-sc-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:04Z",
+      "updated_at": "2026-12-24T13:06:07Z"
     },
     {
       "name": "turtle-island-us-sd-cheyenne-river-sioux-tribe-of-the-cheyen-master-litigation",
@@ -6493,6 +6853,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T18:06:58Z",
       "updated_at": "2026-11-22T06:27:28Z"
+    },
+    {
+      "name": "turtle-island-us-sd-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:52Z",
+      "updated_at": "2026-12-22T20:21:54Z"
     },
     {
       "name": "turtle-island-us-sd-oglala-sioux-tribe-master-litigation",
@@ -6540,6 +6909,15 @@
       "updated_at": "2026-11-22T06:27:31Z"
     },
     {
+      "name": "turtle-island-us-tn-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:09Z",
+      "updated_at": "2026-12-24T13:06:11Z"
+    },
+    {
       "name": "turtle-island-us-tx-alabama-coushatta-tribe-of-texas-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -6558,6 +6936,15 @@
       "updated_at": "2026-11-22T06:27:33Z"
     },
     {
+      "name": "turtle-island-us-tx-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:22:00Z",
+      "updated_at": "2026-12-22T20:22:03Z"
+    },
+    {
       "name": "turtle-island-us-tx-ysleta-del-sur-pueblo-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -6574,6 +6961,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:28:56Z",
       "updated_at": "2026-11-22T06:27:34Z"
+    },
+    {
+      "name": "turtle-island-us-ut-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:13Z",
+      "updated_at": "2026-12-24T13:06:15Z"
     },
     {
       "name": "turtle-island-us-ut-northwestern-band-of-the-shoshone-nation-master-litigation",
@@ -6630,6 +7026,15 @@
       "updated_at": "2026-11-22T06:27:38Z"
     },
     {
+      "name": "turtle-island-us-va-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-22T20:21:39Z",
+      "updated_at": "2026-12-22T20:21:41Z"
+    },
+    {
       "name": "turtle-island-us-va-monacan-indian-nation-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -6673,6 +7078,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T15:03:15Z",
       "updated_at": "2026-11-22T06:27:41Z"
+    },
+    {
+      "name": "turtle-island-us-vt-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:17Z",
+      "updated_at": "2026-12-24T13:06:19Z"
     },
     {
       "name": "turtle-island-us-wa-confederated-tribes-and-bands-of-the-yak-master-litigation",
@@ -6763,6 +7177,15 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-05T01:14:20Z",
       "updated_at": "2026-11-22T06:27:47Z"
+    },
+    {
+      "name": "turtle-island-us-wa-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:22Z",
+      "updated_at": "2026-12-24T13:06:24Z"
     },
     {
       "name": "turtle-island-us-wa-muckleshoot-indian-tribe-master-litigation",
@@ -7026,6 +7449,15 @@
       "updated_at": "2026-11-22T06:28:06Z"
     },
     {
+      "name": "turtle-island-us-wi-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:30Z",
+      "updated_at": "2026-12-24T13:06:33Z"
+    },
+    {
       "name": "turtle-island-us-wi-menominee-indian-tribe-of-wisconsin-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -7080,6 +7512,15 @@
       "updated_at": "2026-11-22T06:28:10Z"
     },
     {
+      "name": "turtle-island-us-wv-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:26Z",
+      "updated_at": "2026-12-24T13:06:28Z"
+    },
+    {
       "name": "turtle-island-us-wy-eastern-shoshone-tribe-of-the-wind-river-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -7089,6 +7530,15 @@
       "updated_at": "2026-11-22T06:28:11Z"
     },
     {
+      "name": "turtle-island-us-wy-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "hist",
+      "domain_legacy": "turtle-island",
+      "created_at": "2026-12-24T13:06:34Z",
+      "updated_at": "2026-12-24T13:06:36Z"
+    },
+    {
       "name": "turtle-island-us-wy-northern-arapaho-tribe-of-the-wind-river-master-litigation",
       "default_branch": "master",
       "archived": false,
@@ -7096,24 +7546,599 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-05T23:17:17Z",
       "updated_at": "2026-11-22T06:28:11Z"
+    },
+    {
+      "name": "africa-ao-cabinda-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:02Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-cm-ambazonia-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:09Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-es-western-sahara-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:15Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-fr-imuhagh-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:22Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-gb-ambazonia-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:28Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-gb-chagos-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:33Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-ma-western-sahara-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:39Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-ml-azawad-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:45Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-ne-azawad-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:52Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-ng-biafra-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T12:10:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-pt-cabinda-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T13:41:19Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "africa-us-chagos-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "africa",
+      "created_at": "2026-12-28T13:42:25Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-cn-east-turkestan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:43:32Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-cn-southern-mongolia-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:44:38Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-cn-tibet-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:45:45Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-gb-palestine-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:46:51Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-gb-rohingya-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:47:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-in-kashmir-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:49:04Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-in-nagalim-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:50:11Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-iq-kurds-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T13:51:18Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-ir-balochistan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:39:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-ir-kurds-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:41:04Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-mm-chin-state-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:42:10Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-mm-kachin-state-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:43:17Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-mm-kawthoolei-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:44:24Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-mm-rohingya-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:45:31Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-mm-shan-state-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:46:37Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-pk-azad-kashmir-gilgit-baltistan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:47:44Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-pk-balochistan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:48:50Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-sy-kurds-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T14:49:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "asia-tr-kurds-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "asia",
+      "created_at": "2026-12-28T15:38:37Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-fi-sami-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:39:44Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-gb-ireland-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:40:51Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-gb-malta-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:41:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-gb-scotland-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:43:04Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-no-sami-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:44:10Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-ru-chechnya-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:45:16Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-ru-circassia-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:46:23Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-ru-dagestan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:47:30Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-ru-sami-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T15:48:37Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-ru-tatarstan-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T16:37:16Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "europe-se-sami-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "europe",
+      "created_at": "2026-12-28T16:38:23Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "latam-ag-waomoni-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "latam",
+      "created_at": "2026-12-28T16:39:30Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "latam-fr-karukera-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "latam",
+      "created_at": "2026-12-28T16:40:36Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "latam-fr-madinina-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "latam",
+      "created_at": "2026-12-28T16:41:43Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "moana-polynesia-fr-maohi-nui-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "moana-polynesia",
+      "created_at": "2026-12-28T16:42:50Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "north-america-dk-kalaallit-nunaat-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "north-america",
+      "created_at": "2026-12-28T16:43:58Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "north-america-us-kalaallit-nunaat-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "north-america",
+      "created_at": "2026-12-28T16:45:05Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "pacific-fr-kanaky-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-28T16:46:12Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "pacific-id-south-moluccas-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-28T16:47:19Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "pacific-nl-south-moluccas-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "pacific",
+      "created_at": "2026-12-28T17:35:59Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "south-america-ar-mapuche-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "south-america",
+      "created_at": "2026-12-28T17:37:06Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "south-america-cl-mapuche-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "south-america",
+      "created_at": "2026-12-28T17:38:13Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "south-america-es-mapuche-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "south-america",
+      "created_at": "2026-12-28T17:39:20Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-bc-wetsuweten-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:40:27Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-haudenosaunee-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:41:34Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-nl-qc-innu-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:42:41Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:43:48Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-prairies-metis-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:44:56Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-qc-kanienkehaka-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:46:02Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-ca-sk-mb-cree-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T18:34:42Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T18:35:49Z",
+      "updated_at": "2026-12-28T18:54:23Z"
+    },
+    {
+      "name": "turtle-island-us-sd-lakota-nation-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T18:36:57Z",
+      "updated_at": "2026-12-28T18:54:23Z"
     }
   ],
   "counts_by_track_domain": {
-    "curr:north-america": 1,
+    "curr:north-america": 3,
     "curr:west-papua": 12,
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
     "hist:pacific": 21,
     "hist:polynesia": 1,
-    "hist:turtle-island": 602,
+    "hist:turtle-island": 652,
     "hist:usrep": 9,
     "hist:west-papua": 1,
-    "ops:meta": 3
+    "ops:meta": 3,
+    "curr:africa": 12,
+    "curr:asia": 19,
+    "curr:europe": 11,
+    "curr:latam": 3,
+    "curr:moana-polynesia": 1,
+    "curr:pacific": 3,
+    "curr:south-america": 3,
+    "curr:turtle": 9
   },
   "counts_by_track": {
-    "curr": 13,
-    "hist": 770,
+    "curr": 76,
+    "hist": 820,
     "ops": 3
   }
 }
