@@ -4,6 +4,10 @@ Source of truth for the GlobalRestitutionAlliance org: naming contract, repo inv
 
 > **PERMANENT STANDARD (2026-12-28):** Every repo registered here must conform to `CUBA_BASELINE_STANDARD.md` (workspace root) — canonical structure, Phases A–I pipeline, evidentiary doctrine (no fabrication; hash everything; status discipline), and the Research Thoroughness Doctrine (Kennedy–Lansky–Onassis exemplar). Binding on all sessions/agents/models. Amendment only by direct user directive.
 
+> ## ⚠ DATA INTEGRITY ADVISORY (2026-12-31) — tribal-corpus fabrication contamination
+> A marker scan found a fabricated "Wave 1" claim-content family — a non-existent "1986 ICJ Judgment Direct Reparations" mandate (the 1986 ICJ judgment is *Nicaragua v. United States*), malformed `$$40.00B` "Audited Pool" amounts, Nicaraguan port references (Corinto / Puerto Sandino / El Bluff), and "Republic of [Tribe]" jurisdictions — present in **4,365 live files across all 597 BIA tribal repos** registered under `hist:turtle-island`. The content is tracked and pushed in those PUBLIC repos. Per-repo histories show contested remediation (decontamination → revert → **revert-undo** → QA-fix → revert) with fabricated rows still present at HEAD.
+> **Until a user/counsel-approved quarantine or purge completes: do not cite, rely on, or build upon `Master_*_Restitution_Crosswalk_*` files or comparable "Wave 1" claim rows in these repos.** The registry inventory itself (names, tracks, counts) is accurate; this advisory concerns repo CONTENT. Evidence & disposition options: workspace task ledger (local-only, not vendored).
+
 ## Naming Contract (v2)
 
 ### Grammar
