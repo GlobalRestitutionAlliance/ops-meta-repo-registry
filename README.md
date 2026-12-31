@@ -84,8 +84,35 @@ Local `CURRENT_EVENTS/` folders and GitHub remotes renamed to the v2 contract. F
 | `pacific-ru-west-papua-master-litigation` |
 | `north-america-us-ia-middletown-lead-azide-detonation-master-litigation` |
 
+### Registry remediation log (2026-12-30)
+
+Turtle Island duplication audit + naming-contract remediation (user-directed):
+
+- **10 tribal renames** — missing `<state>` slot repaired (GitHub-renamed; old URLs redirect; local folder remotes updated):
+
+| Old name | New name |
+|---|---|
+| `turtle-island-us-native-village-of-akhiok-master-litigation` | `turtle-island-us-ak-native-village-of-akhiok-master-litigation` |
+| `turtle-island-us-pribilof-islands-aleut-communities-of-st-master-litigation` | `turtle-island-us-ak-pribilof-islands-aleut-communities-of-st-master-litigation` |
+| `turtle-island-us-paiute-indian-tribe-of-utah-indian-peaks-master-litigation` | `turtle-island-us-ut-paiute-indian-tribe-of-utah-indian-peaks-master-litigation` |
+| `turtle-island-us-paiute-indian-tribe-of-utah-kanosh-band-master-litigation` | `turtle-island-us-ut-paiute-indian-tribe-of-utah-kanosh-band-master-litigation` |
+| `turtle-island-us-paiute-indian-tribe-of-utah-koosharem-ba-master-litigation` | `turtle-island-us-ut-paiute-indian-tribe-of-utah-koosharem-ba-master-litigation` |
+| `turtle-island-us-paiute-indian-tribe-of-utah-shivwits-ban-master-litigation` | `turtle-island-us-ut-paiute-indian-tribe-of-utah-shivwits-ban-master-litigation` |
+| `turtle-island-us-washoe-tribe-of-nevada-california-dressl-master-litigation` | `turtle-island-us-nv-washoe-tribe-of-nevada-california-dressl-master-litigation` |
+| `turtle-island-us-washoe-tribe-of-nevada-california-stewar-master-litigation` | `turtle-island-us-nv-washoe-tribe-of-nevada-california-stewar-master-litigation` |
+| `turtle-island-us-washoe-tribe-of-nevada-california-washoe-master-litigation` | `turtle-island-us-nv-washoe-tribe-of-nevada-california-washoe-master-litigation` |
+| `turtle-island-us-washoe-tribe-of-nevada-california-woodfo-master-litigation` | `turtle-island-us-nv-washoe-tribe-of-nevada-california-woodfo-master-litigation` |
+
+- **3 dedup archives** — true duplicate clone pairs discovered (identical 15-commit histories incl. the 2026-11-24 corruption-revert); the state-slotted canonical twin is retained, the violating twin archived (reversible; not deleted). Archived twins uniquely contain `_fixed` repair variants (Dashboards/Matrix/complaints) — flagged for counsel review before any migration:
+  - `turtle-island-us-washoe-tribe-of-nevada-california-carson-master-litigation` (canonical: `turtle-island-us-nv-washoe-tribe-of-nevada-california-carson-master-litigation`)
+  - `turtle-island-us-te-moak-tribe-of-western-shoshone-indian-master-litigation` (canonical: `turtle-island-us-nv-te-moak-tribe-of-western-shoshone-indian-master-litigation`)
+  - `turtle-island-us-paiute-indian-tribe-of-utah-cedar-band-o-master-litigation` (canonical: `turtle-island-us-ut-paiute-indian-tribe-of-utah-cedar-band-o-master-litigation`)
+- **5 domain reclassifications** — `turtle-island-us-african-american-reparations-master-litigation` → `usrep`; `turtle-island-us-dw-nuclear-downwinders`, `turtle-island-us-er-extraordinary-rendition-victims`, `turtle-island-us-gt-guantanamo-detainees`, `turtle-island-us-ja-japanese-american-internees` → `north-america` (physically located in `US_DOMESTIC_VICTIMS/`; not Turtle Island victims). `hist:turtle-island` is now **647 = 594 active tribes + 3 archived duplicates + 50 state masters**.
+- **14 local-only registrations** (flagged `local_only: true`, `pending_push: true`; flip flags + set GitHub timestamps on GRA push): 7 CA province/territory First Nations masters (`turtle-island-ca-ab-sk/atlantic/bc/mb/on/qc-first-nations`, `turtle-island-ca-territories-indigenous`) + 7 Nunavut Inuit per-offender sister repos (`turtle-island-dk/es/fr/gb/pt/us/va-nunavut-inuit`; sisters of `turtle-island-ca-nu-nunavut-inuit`). Built 2026-12-30 via the Bill C-39 retroactive vein & strata engine; 0 remotes; `PHASE_D_E_LOCAL_ONLY`.
+- **Stale cross-reference repair** — in-repo references to the three pre-finalization CA names (`ca-prairies-metis`, `ca-nunavut-inuit`, `ca-haudenosaunee`; renames already carried via `previous_name`) fixed 2026-12-30: 829 lines / 441 files across 22 repos; historical creation-log lines preserved; frozen archive snapshots under `99_Archives_and_Manifests/` restored untouched; 10 DOCX twins flagged for counsel (binaries not auto-edited). Local folder remotes for the 3 renamed CA repos + 10 renamed tribal repos updated to current names.
+
 ## Files
-- `registry/repos.json` — full inventory (899 repos as of 2026-12-30) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` — full inventory (913 entries as of 2026-12-30: 899 GitHub repos + 14 local-only pending push, flagged `local_only`/`pending_push`) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
-  "generated_at": "2026-12-30T18:17:11Z",
-  "repo_count": 899,
+  "generated_at": "2026-12-31T03:53:11Z",
+  "repo_count": 913,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -2236,7 +2236,7 @@
       "default_branch": "main",
       "archived": false,
       "track": "hist",
-      "domain_legacy": "turtle-island",
+      "domain_legacy": "usrep",
       "created_at": "2026-12-17T22:15:46Z",
       "updated_at": "2026-12-17T22:15:59Z"
     },
@@ -5539,7 +5539,7 @@
       "default_branch": "main",
       "archived": false,
       "track": "hist",
-      "domain_legacy": "turtle-island",
+      "domain_legacy": "north-america",
       "created_at": "2026-12-17T22:16:23Z",
       "updated_at": "2026-12-17T22:16:37Z"
     },
@@ -5548,7 +5548,7 @@
       "default_branch": "main",
       "archived": false,
       "track": "hist",
-      "domain_legacy": "turtle-island",
+      "domain_legacy": "north-america",
       "created_at": "2026-12-18T09:04:40Z",
       "updated_at": "2026-12-18T09:04:53Z"
     },
@@ -5593,7 +5593,7 @@
       "default_branch": "master",
       "archived": false,
       "track": "hist",
-      "domain_legacy": "turtle-island",
+      "domain_legacy": "north-america",
       "created_at": "2026-11-04T02:48:47Z",
       "updated_at": "2026-11-22T06:25:39Z"
     },
@@ -5683,7 +5683,7 @@
       "default_branch": "master",
       "archived": false,
       "track": "hist",
-      "domain_legacy": "turtle-island",
+      "domain_legacy": "north-america",
       "created_at": "2026-11-04T02:48:52Z",
       "updated_at": "2026-11-22T06:25:42Z"
     },
@@ -6237,13 +6237,14 @@
       "updated_at": "2026-11-22T06:26:14Z"
     },
     {
-      "name": "turtle-island-us-native-village-of-akhiok-master-litigation",
+      "name": "turtle-island-us-ak-native-village-of-akhiok-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T10:56:03Z",
-      "updated_at": "2026-11-22T06:26:15Z"
+      "updated_at": "2026-11-22T06:26:15Z",
+      "previous_name": "turtle-island-us-native-village-of-akhiok-master-litigation"
     },
     {
       "name": "turtle-island-us-nc-eastern-band-of-cherokee-indians-master-litigation",
@@ -7292,56 +7293,61 @@
     {
       "name": "turtle-island-us-paiute-indian-tribe-of-utah-cedar-band-o-master-litigation",
       "default_branch": "master",
-      "archived": false,
+      "archived": true,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:25:40Z",
       "updated_at": "2026-11-22T06:27:21Z"
     },
     {
-      "name": "turtle-island-us-paiute-indian-tribe-of-utah-indian-peaks-master-litigation",
+      "name": "turtle-island-us-ut-paiute-indian-tribe-of-utah-indian-peaks-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:25:48Z",
-      "updated_at": "2026-11-22T06:27:21Z"
+      "updated_at": "2026-11-22T06:27:21Z",
+      "previous_name": "turtle-island-us-paiute-indian-tribe-of-utah-indian-peaks-master-litigation"
     },
     {
-      "name": "turtle-island-us-paiute-indian-tribe-of-utah-kanosh-band-master-litigation",
+      "name": "turtle-island-us-ut-paiute-indian-tribe-of-utah-kanosh-band-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:27:22Z",
-      "updated_at": "2026-11-22T06:27:22Z"
+      "updated_at": "2026-11-22T06:27:22Z",
+      "previous_name": "turtle-island-us-paiute-indian-tribe-of-utah-kanosh-band-master-litigation"
     },
     {
-      "name": "turtle-island-us-paiute-indian-tribe-of-utah-koosharem-ba-master-litigation",
+      "name": "turtle-island-us-ut-paiute-indian-tribe-of-utah-koosharem-ba-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:27:41Z",
-      "updated_at": "2026-11-22T06:27:23Z"
+      "updated_at": "2026-11-22T06:27:23Z",
+      "previous_name": "turtle-island-us-paiute-indian-tribe-of-utah-koosharem-ba-master-litigation"
     },
     {
-      "name": "turtle-island-us-paiute-indian-tribe-of-utah-shivwits-ban-master-litigation",
+      "name": "turtle-island-us-ut-paiute-indian-tribe-of-utah-shivwits-ban-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:28:41Z",
-      "updated_at": "2026-11-22T06:27:23Z"
+      "updated_at": "2026-11-22T06:27:23Z",
+      "previous_name": "turtle-island-us-paiute-indian-tribe-of-utah-shivwits-ban-master-litigation"
     },
     {
-      "name": "turtle-island-us-pribilof-islands-aleut-communities-of-st-master-litigation",
+      "name": "turtle-island-us-ak-pribilof-islands-aleut-communities-of-st-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-04T10:56:23Z",
-      "updated_at": "2026-11-22T06:27:24Z"
+      "updated_at": "2026-11-22T06:27:24Z",
+      "previous_name": "turtle-island-us-pribilof-islands-aleut-communities-of-st-master-litigation"
     },
     {
       "name": "turtle-island-us-ri-master-litigation",
@@ -7472,7 +7478,7 @@
     {
       "name": "turtle-island-us-te-moak-tribe-of-western-shoshone-indian-master-litigation",
       "default_branch": "master",
-      "archived": false,
+      "archived": true,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T08:28:48Z",
@@ -7931,47 +7937,51 @@
     {
       "name": "turtle-island-us-washoe-tribe-of-nevada-california-carson-master-litigation",
       "default_branch": "master",
-      "archived": false,
+      "archived": true,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T09:26:47Z",
       "updated_at": "2026-11-22T06:28:01Z"
     },
     {
-      "name": "turtle-island-us-washoe-tribe-of-nevada-california-dressl-master-litigation",
+      "name": "turtle-island-us-nv-washoe-tribe-of-nevada-california-dressl-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T09:26:54Z",
-      "updated_at": "2026-11-22T06:28:01Z"
+      "updated_at": "2026-11-22T06:28:01Z",
+      "previous_name": "turtle-island-us-washoe-tribe-of-nevada-california-dressl-master-litigation"
     },
     {
-      "name": "turtle-island-us-washoe-tribe-of-nevada-california-stewar-master-litigation",
+      "name": "turtle-island-us-nv-washoe-tribe-of-nevada-california-stewar-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T09:28:30Z",
-      "updated_at": "2026-11-22T06:28:02Z"
+      "updated_at": "2026-11-22T06:28:02Z",
+      "previous_name": "turtle-island-us-washoe-tribe-of-nevada-california-stewar-master-litigation"
     },
     {
-      "name": "turtle-island-us-washoe-tribe-of-nevada-california-washoe-master-litigation",
+      "name": "turtle-island-us-nv-washoe-tribe-of-nevada-california-washoe-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T09:28:47Z",
-      "updated_at": "2026-11-22T06:28:02Z"
+      "updated_at": "2026-11-22T06:28:02Z",
+      "previous_name": "turtle-island-us-washoe-tribe-of-nevada-california-washoe-master-litigation"
     },
     {
-      "name": "turtle-island-us-washoe-tribe-of-nevada-california-woodfo-master-litigation",
+      "name": "turtle-island-us-nv-washoe-tribe-of-nevada-california-woodfo-master-litigation",
       "default_branch": "master",
       "archived": false,
       "track": "hist",
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-06T09:29:48Z",
-      "updated_at": "2026-11-22T06:28:03Z"
+      "updated_at": "2026-11-22T06:28:03Z",
+      "previous_name": "turtle-island-us-washoe-tribe-of-nevada-california-woodfo-master-litigation"
     },
     {
       "name": "turtle-island-us-wi-bad-river-band-of-the-lake-superior-trib-master-litigation",
@@ -8116,6 +8126,160 @@
       "domain_legacy": "turtle-island",
       "created_at": "2026-11-05T23:17:17Z",
       "updated_at": "2026-11-22T06:28:11Z"
+    },
+    {
+      "name": "turtle-island-ca-ab-sk-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:00Z",
+      "updated_at": "2026-12-31T03:38:01Z"
+    },
+    {
+      "name": "turtle-island-ca-atlantic-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:02Z",
+      "updated_at": "2026-12-31T03:38:01Z"
+    },
+    {
+      "name": "turtle-island-ca-bc-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:05Z",
+      "updated_at": "2026-12-31T03:38:01Z"
+    },
+    {
+      "name": "turtle-island-ca-mb-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:11Z",
+      "updated_at": "2026-12-31T03:38:02Z"
+    },
+    {
+      "name": "turtle-island-ca-on-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:16Z",
+      "updated_at": "2026-12-31T03:38:02Z"
+    },
+    {
+      "name": "turtle-island-ca-qc-first-nations-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:19Z",
+      "updated_at": "2026-12-31T03:38:02Z"
+    },
+    {
+      "name": "turtle-island-ca-territories-indigenous-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:47:25Z",
+      "updated_at": "2026-12-31T03:38:03Z"
+    },
+    {
+      "name": "turtle-island-dk-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:45Z",
+      "updated_at": "2026-12-31T03:38:03Z"
+    },
+    {
+      "name": "turtle-island-es-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:46Z",
+      "updated_at": "2026-12-31T03:38:03Z"
+    },
+    {
+      "name": "turtle-island-fr-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:44Z",
+      "updated_at": "2026-12-31T03:38:03Z"
+    },
+    {
+      "name": "turtle-island-gb-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:43Z",
+      "updated_at": "2026-12-31T03:38:03Z"
+    },
+    {
+      "name": "turtle-island-pt-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:47Z",
+      "updated_at": "2026-12-31T03:38:04Z"
+    },
+    {
+      "name": "turtle-island-us-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:49Z",
+      "updated_at": "2026-12-31T03:38:04Z"
+    },
+    {
+      "name": "turtle-island-va-nunavut-inuit-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "local_only": true,
+      "pending_push": true,
+      "created_at": "2026-12-30T07:09:48Z",
+      "updated_at": "2026-12-31T03:38:04Z"
     }
   ],
   "counts_by_track_domain": {
@@ -8127,20 +8291,21 @@
     "curr:north-america": 3,
     "curr:pacific": 3,
     "curr:south-america": 3,
-    "curr:turtle": 9,
+    "curr:turtle": 23,
     "curr:west-papua": 12,
     "hist:africa": 54,
     "hist:asia": 48,
     "hist:latam": 34,
+    "hist:north-america": 4,
     "hist:pacific": 21,
     "hist:polynesia": 1,
-    "hist:turtle-island": 652,
-    "hist:usrep": 9,
+    "hist:turtle-island": 647,
+    "hist:usrep": 10,
     "hist:west-papua": 1,
     "ops:meta": 3
   },
   "counts_by_track": {
-    "curr": 76,
+    "curr": 90,
     "hist": 820,
     "ops": 3
   }
