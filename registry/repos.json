@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "naming_contract": "v2",
   "naming_grammar": "[<track>-]<continent>-<offending-nation>-<victim-location>[-<event>]-master-litigation",
-  "generated_at": "2027-01-02T09:35:49Z",
-  "repo_count": 921,
+  "generated_at": "2027-01-02T12:22:04Z",
+  "repo_count": 927,
   "tracks": {
     "hist": "historical record / litigation archive",
     "curr": "current event / active modern transgression",
@@ -2193,44 +2193,24 @@
       "updated_at": "2027-01-02T09:31:26Z"
     },
     {
-      "name": "turtle-island-ca-ab-sk-first-nations-master-litigation",
+      "name": "turtle-island-ca-ab-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "pending_push": true,
       "created_at": "2027-01-02T08:47:34Z",
-      "updated_at": "2027-01-02T09:00:51Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-ab-sk-first-nations-master-litigation"
     },
     {
-      "name": "turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation",
+      "name": "turtle-island-ca-bc-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "created_at": "2026-12-28T17:44:56Z",
-      "updated_at": "2026-12-30T14:17:42Z",
-      "previous_name": "turtle-island-ca-prairies-metis-master-litigation"
-    },
-    {
-      "name": "turtle-island-ca-atlantic-first-nations-master-litigation",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "turtle",
-      "pending_push": true,
-      "created_at": "2027-01-02T08:47:57Z",
-      "updated_at": "2027-01-02T09:00:57Z"
-    },
-    {
-      "name": "turtle-island-ca-bc-first-nations-master-litigation",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "turtle",
-      "pending_push": true,
       "created_at": "2027-01-02T08:47:26Z",
-      "updated_at": "2027-01-02T09:00:49Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-bc-first-nations-master-litigation"
     },
     {
       "name": "turtle-island-ca-bc-wetsuweten-master-litigation",
@@ -2242,14 +2222,33 @@
       "updated_at": "2026-12-30T09:00:20Z"
     },
     {
-      "name": "turtle-island-ca-mb-first-nations-master-litigation",
+      "name": "turtle-island-ca-mb-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "pending_push": true,
       "created_at": "2027-01-02T08:47:42Z",
-      "updated_at": "2027-01-02T09:00:53Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-mb-first-nations-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-mb-prairies-metis-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2026-12-28T17:44:56Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-prairies-metis-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-nb-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T12:22:22Z",
+      "updated_at": "2027-01-02T12:22:24Z"
     },
     {
       "name": "turtle-island-ca-nb-wolastoqey-master-litigation",
@@ -2261,22 +2260,63 @@
       "updated_at": "2027-01-02T09:00:27Z"
     },
     {
-      "name": "turtle-island-ca-nl-qc-innu-master-litigation",
+      "name": "turtle-island-ca-nl-innu-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
       "created_at": "2026-12-28T17:42:41Z",
-      "updated_at": "2026-12-30T09:00:36Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-nl-qc-innu-master-litigation"
     },
     {
-      "name": "turtle-island-ca-ns-nb-pe-mikmaq-master-litigation",
+      "name": "turtle-island-ca-nl-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T12:22:46Z",
+      "updated_at": "2027-01-02T12:22:48Z"
+    },
+    {
+      "name": "turtle-island-ca-ns-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T08:47:57Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-atlantic-first-nations-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-ns-mikmaq-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
       "created_at": "2027-01-02T09:00:11Z",
-      "updated_at": "2027-01-02T09:00:21Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-ns-nb-pe-mikmaq-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-nt-gwichin-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T09:32:11Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-yt-nt-gwichin-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-nt-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T08:48:05Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-territories-indigenous-master-litigation"
     },
     {
       "name": "turtle-island-ca-nt-tlicho-master-litigation",
@@ -2286,6 +2326,15 @@
       "domain_legacy": "turtle",
       "created_at": "2027-01-02T09:31:44Z",
       "updated_at": "2027-01-02T09:31:54Z"
+    },
+    {
+      "name": "turtle-island-ca-nu-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T12:23:56Z",
+      "updated_at": "2027-01-02T12:23:58Z"
     },
     {
       "name": "turtle-island-ca-nu-nunavut-inuit-master-litigation",
@@ -2298,43 +2347,43 @@
       "previous_name": "turtle-island-ca-nunavut-inuit-master-litigation"
     },
     {
-      "name": "turtle-island-ca-on-first-nations-master-litigation",
-      "default_branch": "main",
-      "archived": false,
-      "track": "curr",
-      "domain_legacy": "turtle",
-      "pending_push": true,
-      "created_at": "2027-01-02T08:47:18Z",
-      "updated_at": "2027-01-02T09:00:47Z"
-    },
-    {
-      "name": "turtle-island-ca-on-mb-anishinaabe-master-litigation",
+      "name": "turtle-island-ca-on-anishinaabe-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
       "created_at": "2027-01-02T09:00:24Z",
-      "updated_at": "2027-01-02T09:00:34Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-on-mb-anishinaabe-master-litigation"
     },
     {
-      "name": "turtle-island-ca-on-qc-haudenosaunee-master-litigation",
+      "name": "turtle-island-ca-on-haudenosaunee-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
       "created_at": "2026-12-28T17:41:34Z",
-      "updated_at": "2026-12-30T14:17:19Z",
+      "updated_at": "2027-01-02T12:22:04Z",
       "previous_name": "turtle-island-ca-haudenosaunee-master-litigation"
     },
     {
-      "name": "turtle-island-ca-qc-first-nations-master-litigation",
+      "name": "turtle-island-ca-on-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "pending_push": true,
-      "created_at": "2027-01-02T08:47:49Z",
-      "updated_at": "2027-01-02T09:00:55Z"
+      "created_at": "2027-01-02T08:47:18Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-on-first-nations-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-pe-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T12:23:09Z",
+      "updated_at": "2027-01-02T12:23:11Z"
     },
     {
       "name": "turtle-island-ca-qc-kanienkehaka-master-litigation",
@@ -2346,32 +2395,42 @@
       "updated_at": "2026-12-30T09:00:59Z"
     },
     {
-      "name": "turtle-island-ca-sk-mb-cree-master-litigation",
+      "name": "turtle-island-ca-qc-master-litigation",
+      "default_branch": "main",
+      "archived": false,
+      "track": "curr",
+      "domain_legacy": "turtle",
+      "created_at": "2027-01-02T08:47:49Z",
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-qc-first-nations-master-litigation"
+    },
+    {
+      "name": "turtle-island-ca-sk-cree-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
       "created_at": "2026-12-28T18:34:42Z",
-      "updated_at": "2026-12-30T09:01:06Z"
+      "updated_at": "2027-01-02T12:22:04Z",
+      "previous_name": "turtle-island-ca-sk-mb-cree-master-litigation"
     },
     {
-      "name": "turtle-island-ca-territories-indigenous-master-litigation",
+      "name": "turtle-island-ca-sk-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "pending_push": true,
-      "created_at": "2027-01-02T08:48:05Z",
-      "updated_at": "2027-01-02T09:00:59Z"
+      "created_at": "2027-01-02T12:21:58Z",
+      "updated_at": "2027-01-02T12:22:00Z"
     },
     {
-      "name": "turtle-island-ca-yt-nt-gwichin-master-litigation",
+      "name": "turtle-island-ca-yt-master-litigation",
       "default_branch": "main",
       "archived": false,
       "track": "curr",
       "domain_legacy": "turtle",
-      "created_at": "2027-01-02T09:32:11Z",
-      "updated_at": "2027-01-02T09:32:21Z"
+      "created_at": "2027-01-02T12:23:33Z",
+      "updated_at": "2027-01-02T12:23:35Z"
     },
     {
       "name": "turtle-island-dk-nunavut-inuit-master-litigation",
@@ -8356,7 +8415,7 @@
     "curr:north-america": 3,
     "curr:pacific": 3,
     "curr:south-america": 3,
-    "curr:turtle": 29,
+    "curr:turtle": 35,
     "curr:west-papua": 12,
     "hist:africa": 54,
     "hist:asia": 48,
@@ -8370,7 +8429,7 @@
     "ops:meta": 4
   },
   "counts_by_track": {
-    "curr": 97,
+    "curr": 103,
     "hist": 820,
     "ops": 4
   }

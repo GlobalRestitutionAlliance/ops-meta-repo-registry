@@ -123,8 +123,14 @@ Turtle Island duplication audit + naming-contract remediation (user-directed):
 - **7 CA regional umbrella parent hubs pushed live** (`local_only` / `pending_push` flags cleared; tagged `REGIONAL_COALITION_UMBRELLA` / `PARENT_HUB`): `turtle-island-ca-{ab-sk,atlantic,bc,mb,on,qc}-first-nations-master-litigation` + `turtle-island-ca-territories-indigenous-master-litigation`.
 - **6 new CA individual-nation child repos created, pushed live & registered** (`INDIVIDUAL_NATION_SISTER_REPO` under the 7 regional parent hubs, enforcing the Pan-Americas 1-Nation-Per-Offending-Country rule): `turtle-island-ca-ns-nb-pe-mikmaq-master-litigation`, `turtle-island-ca-nb-wolastoqey-master-litigation`, `turtle-island-ca-on-mb-anishinaabe-master-litigation`, `turtle-island-ca-ab-blackfoot-master-litigation`, `turtle-island-ca-nt-tlicho-master-litigation`, `turtle-island-ca-yt-nt-gwichin-master-litigation` (bringing total live Canadian GRA repos to **20 = 7 regional parent hubs + 13 individual-nation sister repos**).
 
+### Turtle Island 1-Code US↔CA Homogenization Log (2027-01-02)
+- **Exact Naming Parity:** Subnational hubs = `turtle-island-<iso2>-<code2>-master-litigation` (**50 US states + 13 CA provinces/territories**); Sovereign Nations = `turtle-island-<iso2>-<1_primary_code2>-<nation>-master-litigation` (**1 unified repo per sovereign Nation per offending country**).
+- **14 public CA repos renamed** (GitHub 301 redirects preserved): 7 stacked-province nation slugs collapsed to 1 primary seat code (`ns-mikmaq`, `on-anishinaabe`, `on-haudenosaunee`, `nl-innu`, `sk-cree`, `mb-prairies-metis`, `nt-gwichin`) + 7 regional umbrella hubs mapped to 1-code province/territory masters (`on`, `bc`, `mb`, `qc`, `ab`, `ns`, `nt`).
+- **6 missing CA province/territory master hubs created & pushed live** (`sk`, `nb`, `nl`, `pe`, `yt`, `nu`) — bringing total live public Canadian GRA repos to **26 = 13 province/territory hubs + 13 sovereign nation repos**.
+- **5 empty (`size=0`) `PRIVATE` shells archived non-destructively** (retained `PRIVATE`, `0` deletions): `nl-nunatsiavut-inuit`, `nwt-inuvialuit`, `qc-nunavik-inuit`, `archived-empty-20261230-ca-ns-mikmaq-master-litigation`, `archived-empty-20261230-ca-on-anishinaabe-master-litigation`.
+
 ## Files
-- `registry/repos.json` — full inventory (**921 entries** as of 2027-01-02: **907 live GitHub repos** + **14 local-only** Nunavut per-offender sisters pending push, flagged `local_only`/`pending_push`) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline).
+- `registry/repos.json` — full inventory (**927 entries** as of 2027-01-02: **920 live GitHub repos** + **7 local-only** Nunavut per-offender sisters pending push, flagged `local_only`/`pending_push`) with `track`, `domain_legacy`, `default_branch`, `archived`. This is the single source of truth (legacy name → track/domain mapping is inline)..
 
 ## Guardrails (project-wide)
 - No fabricated citations/IDs/amounts/authenticated-evidence claims.
